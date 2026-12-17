@@ -1,0 +1,170 @@
+{
+  "recorded_at": "2026-12-12T22:55:00Z",
+  "checkpoint_uri": "gs://openpi-assets-simeval/pi05_droid_jointpos",
+  "checkpoint_objects": 26,
+  "checkpoint_bytes": 12435136033,
+  "tokenizer_url": "https://data.phail.ai/assets/paligemma_tokenizer.model",
+  "tokenizer_bytes": 4264023,
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "norm_stats_path": "pi05_droid_jointpos/assets/droid/norm_stats.json",
+  "norm_stats_bytes": 4540,
+  "norm_stats_sha256": "57ce9956f9e07d65f8a8205aabec72d436a2c8927f53edb40c7a77b14a5a90c7",
+  "objects": [
+    {
+      "name": "pi05_droid_jointpos/assets/droid/norm_stats.json",
+      "bytes": 4540,
+      "md5_base64": "OFFWtClbLv18NC1QY7zjIQ==",
+      "crc32c_base64": "8nZVBA=="
+    },
+    {
+      "name": "pi05_droid_jointpos/assets/physical-intelligence/droid.lock",
+      "bytes": 0,
+      "md5_base64": "1B2M2Y8AsgTpgAmY7PhCfg==",
+      "crc32c_base64": "AAAAAA=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/._CHECKPOINT_METADATA.swp",
+      "bytes": 12288,
+      "md5_base64": "O9Cn2Tznh0m1kYeU8LCinw==",
+      "crc32c_base64": "nkjdCA=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/_CHECKPOINT_METADATA",
+      "bytes": 258,
+      "md5_base64": "Bxvv2Bgn1Klda+sY2qrftA==",
+      "crc32c_base64": "jg/dgA=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/_METADATA",
+      "bytes": 21402,
+      "md5_base64": "2KbT3SeW+TztM+bI4gRvTQ==",
+      "crc32c_base64": "frXw2w=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/_sharding",
+      "bytes": 11420,
+      "md5_base64": "fWlnNNk1SS+IQh+CEMIX6g==",
+      "crc32c_base64": "4PKBJg=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/array_metadatas/process_0",
+      "bytes": 8856,
+      "md5_base64": "/YmvRR2S0+o29qZiGEPt0w==",
+      "crc32c_base64": "CS/yRg=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/d/d96168daf556c792542e45022ad81496",
+      "bytes": 2190,
+      "md5_base64": "k1KqcWRGz2Bg1zpY7p2jkA==",
+      "crc32c_base64": "SGdLxw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/manifest.ocdbt",
+      "bytes": 117,
+      "md5_base64": "r5uOoO1BtsbtGlRHMN8U8g==",
+      "crc32c_base64": "SGdLxw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/300a0f609d05dca970430d1014ce7201",
+      "bytes": 1043,
+      "md5_base64": "UXpgHTuyALJORCkRcfFm4w==",
+      "crc32c_base64": "SGdLxw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/3ebe671504231c4352b2264b48c5f41a",
+      "bytes": 132975800,
+      "md5_base64": "Rzem3xttoQ0oGNqFs+pDDw==",
+      "crc32c_base64": "zA3E8w=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/463345cfb3f0e30848d75db8f59a75f9",
+      "bytes": 834236922,
+      "md5_base64": "ksbS36rUpC0wZyzeEqoe5w==",
+      "crc32c_base64": "kibkOw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/4ad025b2c57463477d023f4a1f3c8fdd",
+      "bytes": 2239341962,
+      "md5_base64": "t1tzNMuOg/lWB73NYBGoOA==",
+      "crc32c_base64": "cQDUYw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/69250b70d2b93a43ead74280e2786253",
+      "bytes": 30248933,
+      "md5_base64": "4FkMbLjkJJ7AHabFvhBsSg==",
+      "crc32c_base64": "kaNM9w=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/71d536cdbc6191bb4243028aa9815a83",
+      "bytes": 1955460790,
+      "md5_base64": "Cw+9wA7jyInxY9QQPsI37A==",
+      "crc32c_base64": "brB+ug=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/769c49cccda8deef27abb289e728e90d",
+      "bytes": 2239349142,
+      "md5_base64": "co1ney9YPwsvRQG9gCddUw==",
+      "crc32c_base64": "WSOljg=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/838fdfbadcd9a911ca0354ccee7521c2",
+      "bytes": 324,
+      "md5_base64": "eEjj1/2hgbQrLYGriqHgjA==",
+      "crc32c_base64": "SGdLxw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/841b6b515d5b51f073d128cd09d2dc14",
+      "bytes": 1056873141,
+      "md5_base64": "ejpZkB+xvUAIZvTR73kXYg==",
+      "crc32c_base64": "Yzhszg=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/84c8699aa428ced8dd51ac26bff58db1",
+      "bytes": 1336112765,
+      "md5_base64": "EKY4Q4krsSynfFFtE4b6pg==",
+      "crc32c_base64": "YvBH2A=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/885a83a56e9c9951a28fb14098c423ea",
+      "bytes": 70019683,
+      "md5_base64": "nCK9BVzjvNcQT3KP9Kvk5g==",
+      "crc32c_base64": "oye2XA=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/a5295b9c5e4f3a186656920cdc7fd736",
+      "bytes": 2239299568,
+      "md5_base64": "t1bXi691VeP+UyIqjhQwhA==",
+      "crc32c_base64": "jPn8Yw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/ad30f2494d71de8feb972b643665140a",
+      "bytes": 234360,
+      "md5_base64": "p1Wo+HNl+vl33LS01XLkTA==",
+      "crc32c_base64": "NPaBog=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/b10505f5f5f7f49b9a41867ceb8d4507",
+      "bytes": 34991191,
+      "md5_base64": "F53BcJIM80NwuXnWki0uvg==",
+      "crc32c_base64": "vWZgjQ=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/e4def4122ff8730263d1a7d4bf054141",
+      "bytes": 265927012,
+      "md5_base64": "FVnhKqE3uOd6fCQCUUKZHw==",
+      "crc32c_base64": "tSde+g=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/d/f0b89aafbc3c3f9615918206ee05633c",
+      "bytes": 1617,
+      "md5_base64": "PUQbnmsP/SEokH0fxVHG1A==",
+      "crc32c_base64": "SGdLxw=="
+    },
+    {
+      "name": "pi05_droid_jointpos/params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 709,
+      "md5_base64": "yHPRPkz35UNRkzbdqRorng==",
+      "crc32c_base64": "SGdLxw=="
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" viewBox="0 0 760 640" role="img">
+<title>Paired binary outcomes for two official comparisons</title>
+<desc>The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</desc>
+<rect width="760" height="640" fill="#fbf9f6"/>
+<text x="24.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1a1a1a" text-anchor="start">Paired binary outcomes</text>
+<text x="24.0" y="54.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">The same four colors mark the same outcome order in both panels.</text>
+<text x="24.0" y="78.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1a1a1a" text-anchor="start">A. Repeated H15, 4 December versus 7 December</text>
+<text x="24.0" y="98.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">n = 210. Nominal McNemar p = 0.7608, conditional on these evaluations.</text>
+<text x="16.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 16.0 192.0)">Tasks</text>
+<line x1="86" y1="122" x2="86" y2="262" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="86" y1="262" x2="726" y2="262" stroke="#1a1a1a"/>
+<line x1="86" y1="262.0" x2="726" y2="262.0" stroke="#d9d4cc"/>
+<line x1="81" y1="262.0" x2="86" y2="262.0" stroke="#1a1a1a"/>
+<text x="78.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0</text>
+<line x1="86" y1="222.0" x2="726" y2="222.0" stroke="#d9d4cc"/>
+<line x1="81" y1="222.0" x2="86" y2="222.0" stroke="#1a1a1a"/>
+<text x="78.0" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">40</text>
+<line x1="86" y1="182.0" x2="726" y2="182.0" stroke="#d9d4cc"/>
+<line x1="81" y1="182.0" x2="86" y2="182.0" stroke="#1a1a1a"/>
+<text x="78.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">80</text>
+<line x1="86" y1="142.0" x2="726" y2="142.0" stroke="#d9d4cc"/>
+<line x1="81" y1="142.0" x2="86" y2="142.0" stroke="#1a1a1a"/>
+<text x="78.0" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">120</text>
+<rect x="144.0" y="215.0" width="44.0" height="47.0" fill="#009e73"/>
+<text x="166.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">47</text>
+<text x="166.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">Both</text>
+<rect x="304.0" y="239.0" width="44.0" height="23.0" fill="#0072b2"/>
+<text x="326.0" y="231.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">23</text>
+<text x="326.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">4 Dec only</text>
+<rect x="464.0" y="242.0" width="44.0" height="20.0" fill="#d55e00"/>
+<text x="486.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">20</text>
+<text x="486.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">7 Dec only</text>
+<rect x="624.0" y="142.0" width="44.0" height="120.0" fill="#6e6a64"/>
+<text x="646.0" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">120</text>
+<text x="646.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">Both fail</text>
+<text x="24.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1a1a1a" text-anchor="start">B. 4 December H15 versus H8</text>
+<text x="24.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">n = 210. Nominal McNemar p = 0.0115, conditional on these evaluations.</text>
+<text x="16.0" y="454.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 16.0 454.0)">Tasks</text>
+<line x1="86" y1="384" x2="86" y2="524" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="86" y1="524" x2="726" y2="524" stroke="#1a1a1a"/>
+<line x1="86" y1="524.0" x2="726" y2="524.0" stroke="#d9d4cc"/>
+<line x1="81" y1="524.0" x2="86" y2="524.0" stroke="#1a1a1a"/>
+<text x="78.0" y="528.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0</text>
+<line x1="86" y1="484.0" x2="726" y2="484.0" stroke="#d9d4cc"/>
+<line x1="81" y1="484.0" x2="86" y2="484.0" stroke="#1a1a1a"/>
+<text x="78.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">40</text>
+<line x1="86" y1="444.0" x2="726" y2="444.0" stroke="#d9d4cc"/>
+<line x1="81" y1="444.0" x2="86" y2="444.0" stroke="#1a1a1a"/>
+<text x="78.0" y="448.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">80</text>
+<line x1="86" y1="404.0" x2="726" y2="404.0" stroke="#d9d4cc"/>
+<line x1="81" y1="404.0" x2="86" y2="404.0" stroke="#1a1a1a"/>
+<text x="78.0" y="408.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">120</text>
+<rect x="144.0" y="483.0" width="44.0" height="41.0" fill="#009e73"/>
+<text x="166.0" y="475.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">41</text>
+<text x="166.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">Both</text>
+<rect x="304.0" y="495.0" width="44.0" height="29.0" fill="#0072b2"/>
+<text x="326.0" y="487.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">29</text>
+<text x="326.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">H15 only</text>
+<rect x="464.0" y="512.0" width="44.0" height="12.0" fill="#d55e00"/>
+<text x="486.0" y="504.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">12</text>
+<text x="486.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">H8 only</text>
+<rect x="624.0" y="396.0" width="44.0" height="128.0" fill="#6e6a64"/>
+<text x="646.0" y="388.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">128</text>
+<text x="646.0" y="544.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">Both fail</text>
+<rect x="24" y="582" width="14" height="14" fill="#009e73"/>
+<text x="44.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Both succeed</text>
+<rect x="204" y="582" width="14" height="14" fill="#0072b2"/>
+<text x="224.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">First run only</text>
+<rect x="384" y="582" width="14" height="14" fill="#d55e00"/>
+<text x="404.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Second run only</text>
+<rect x="564" y="582" width="14" height="14" fill="#6e6a64"/>
+<text x="584.0" y="594.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Both fail</text>
+
+<text x="24" y="624" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</text>
+</svg>

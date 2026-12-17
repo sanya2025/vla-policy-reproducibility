@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img">
+<title>Task-level stability for historical and post-update H15 runs</title>
+<desc>The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</desc>
+<rect width="760" height="620" fill="#fbf9f6"/>
+<text x="24.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1a1a1a" text-anchor="start">Task stability</text>
+<text x="24.0" y="54.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">Each panel states its own sample. Shares use one decimal place.</text>
+<text x="24.0" y="84.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1a1a1a" text-anchor="start">A. Three historical H15 runs, n = 210</text>
+<text x="24.0" y="104.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">Includes 1 December, before the published 2 December simulator change.</text>
+<text x="198.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">Never</text>
+<rect x="210" y="124" width="186.2" height="26" fill="#0072b2"/>
+<text x="404.2" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">115 (54.8%)</text>
+<text x="198.0" y="188.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">One run</text>
+<rect x="210" y="170" width="53.4" height="26" fill="#0072b2"/>
+<text x="271.4" y="188.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">33 (15.7%)</text>
+<text x="198.0" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">Two runs</text>
+<rect x="210" y="216" width="37.2" height="26" fill="#0072b2"/>
+<text x="255.2" y="234.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">23 (11.0%)</text>
+<text x="198.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">All three</text>
+<rect x="210" y="262" width="63.1" height="26" fill="#0072b2"/>
+<text x="281.1" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">39 (18.6%)</text>
+<text x="24.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#1a1a1a" text-anchor="start">B. Post-update 4 December and 7 December, n = 210</text>
+<text x="24.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">Same organizer image and empty query. 1 December is not in this panel.</text>
+<text x="198.0" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">Neither run</text>
+<rect x="210" y="380" width="194.3" height="26" fill="#0072b2"/>
+<text x="412.3" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">120 (57.1%)</text>
+<text x="198.0" y="444.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">One run</text>
+<rect x="210" y="426" width="69.6" height="26" fill="#0072b2"/>
+<text x="287.6" y="444.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">43 (20.5%)</text>
+<text x="198.0" y="490.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">Both runs</text>
+<rect x="210" y="472" width="76.1" height="26" fill="#0072b2"/>
+<text x="294.1" y="490.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">47 (22.4%)</text>
+
+<text x="24" y="604" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</text>
+</svg>

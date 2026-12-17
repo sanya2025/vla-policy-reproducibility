@@ -1,0 +1,11 @@
+item,value
+notice_url,https://competition.phail.ai/updates
+notice_date,2026-12-02
+change_time_utc,2026-12-02T17:14:00Z
+change,Both simulators send an empty embodiment descriptor. Before that time MolmoSpaces sent remote.molmo_spaces.droid and RoboLab sent remote.robolab.droid.
+dec1_part_start_earliest,2026-12-01T18:18:42.220453Z
+dec1_relation,The recorded part starts are before the published change time.
+dec4_relation,4 December starts are after the published change time.
+dec7_relation,7 December starts are after the published change time.
+e17_relation,13 December is after the published change time.
+comparability,1 December is historical and potentially not comparable with the later runs. The full spread of the three H15 totals is not attributed to stochastic inference alone.

@@ -1,0 +1,12 @@
+scope,successes,tasks,note
+three_runs_including_1_dec,0,115,1 Dec is before the 2 Dec 2026 embodiment-string change
+three_runs_including_1_dec,1,33,1 Dec is before the 2 Dec 2026 embodiment-string change
+three_runs_including_1_dec,2,23,1 Dec is before the 2 Dec 2026 embodiment-string change
+three_runs_including_1_dec,3,39,1 Dec is before the 2 Dec 2026 embodiment-string change
+post_update_4_dec_and_7_dec,0,120,Same image and empty query. Two runs.
+post_update_4_dec_and_7_dec,1,43,Same image and empty query. Two runs.
+post_update_4_dec_and_7_dec,2,47,Same image and empty query. Two runs.
+household_three_runs,0,45,50 household tasks. Includes 1 Dec.
+household_three_runs,1,4,50 household tasks. Includes 1 Dec.
+household_three_runs,2,1,50 household tasks. Includes 1 Dec.
+household_three_runs,3,0,50 household tasks. Includes 1 Dec.

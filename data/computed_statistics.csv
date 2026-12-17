@@ -1,0 +1,27 @@
+kind,name,value,detail
+run_level,same_image_empty_query_n,3,"Unit is one full evaluation, not one episode."
+run_level,same_image_empty_query_mean,0.35476190509304173,Mean of the three recorded totals.
+run_level,same_image_empty_query_min,0.3289682542993909,Lowest of the three totals.
+run_level,same_image_empty_query_max,0.37777777810891466,Highest of the three totals.
+run_level,same_image_empty_query_range,0.04880952380952375,Maximum minus minimum.
+run_level,same_image_empty_query_sample_sd,0.02452303897695295,Sample standard deviation of these three totals. It is not a standard error for a future run.
+paired_binary,h15_vs_h8:all,0.011507789735333063,kappa=0.532319; discordant=41; only_a=29; only_b=12
+paired_binary,h15_vs_h8:molmo.stage_2,1.0,kappa=-0.027397; discordant=3; only_a=2; only_b=1
+paired_binary,h15_vs_h8:molmo.lab_v5,0.210113525390625,kappa=0.423329; discordant=16; only_a=11; only_b=5
+paired_binary,h15_vs_h8:robolab.stage_2,1.0,kappa=0.466019; discordant=11; only_a=5; only_b=6
+paired_binary,h15_vs_h8:robolab.lab_v5,0.0009765625,kappa=0.581315; discordant=11; only_a=11; only_b=0
+paired_binary,repeated_h15:2026-12-04_vs_2026-12-07:all,0.7607916425613439,kappa=0.534296; discordant=43; only_a=23; only_b=20
+paired_binary,repeated_h15:2026-12-04_vs_2026-12-07:molmo.stage_2,1.0,kappa=-0.041667; discordant=4; only_a=2; only_b=2
+paired_binary,repeated_h15:2026-12-04_vs_2026-12-07:molmo.lab_v5,0.3017578125,kappa=0.458306; discordant=15; only_a=10; only_b=5
+paired_binary,repeated_h15:2026-12-04_vs_2026-12-07:robolab.stage_2,1.0,kappa=0.404762; discordant=12; only_a=6; only_b=6
+paired_binary,repeated_h15:2026-12-04_vs_2026-12-07:robolab.lab_v5,0.7744140625,kappa=0.562914; discordant=12; only_a=5; only_b=7
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-04:all,0.0895310789346695,kappa=0.609665; discordant=35; only_a=12; only_b=23
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-04:molmo.stage_2,1.0,kappa=0.479167; discordant=2; only_a=1; only_b=1
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-04:molmo.lab_v5,0.803619384765625,kappa=0.418758; discordant=16; only_a=7; only_b=9
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-04:robolab.stage_2,0.5078125,kappa=0.522293; discordant=9; only_a=3; only_b=6
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-04:robolab.lab_v5,0.0703125,kappa=0.700680; discordant=8; only_a=1; only_b=7
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-07:all,0.22948101302608848,kappa=0.615177; discordant=34; only_a=13; only_b=21
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-07:molmo.stage_2,1.0,kappa=-0.041667; discordant=4; only_a=2; only_b=2
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-07:molmo.lab_v5,0.548828125,kappa=0.599072; discordant=11; only_a=7; only_b=4
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-07:robolab.stage_2,0.453125,kappa=0.628450; discordant=7; only_a=2; only_b=5
+paired_binary,repeated_h15:2026-12-01_vs_2026-12-07:robolab.lab_v5,0.03857421875,kappa=0.561170; discordant=12; only_a=2; only_b=10

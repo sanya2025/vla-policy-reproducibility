@@ -1,0 +1,16 @@
+{
+  "repository": "docker.io/sanya2025/pi05-droid-e17",
+  "tag": "e17-source",
+  "manifest_digest": "sha256:0a961dba3054a8280934c70e541502441598ac1cf3c5ae11109610be1e181b4b",
+  "manifest_media_type": "application/vnd.docker.distribution.manifest.v2+json",
+  "config_digest": "sha256:56f22be13eb23375306424e7e72400d76fa532a3656b474b47b2f0a0450904c9",
+  "os": "linux",
+  "architecture": "amd64",
+  "layer_count": 49,
+  "compressed_bytes": 21937234962,
+  "anonymous_manifest_http": 200,
+  "anonymous_digest_http": 200,
+  "push_start": "2026-12-13T00:17:15Z",
+  "push_log_end": "2026-12-13T00:23:42Z",
+  "local_image_id_match": true
+}

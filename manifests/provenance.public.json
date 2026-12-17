@@ -1,0 +1,49 @@
+{
+  "experiment": "e17",
+  "phase": "b1-b4",
+  "recorded_at": "2026-12-12T22:55:00Z",
+  "redaction": "The private record has one extra field, source.worktree. This copy omits that local path.",
+  "source": {
+    "repository": "https://github.com/Positronic-Robotics/positronic",
+    "commit": "6dd1b5b50f51fd304596469072c096f5fe87f178",
+    "committed_at": "2026-11-30T11:52:00Z",
+    "subject": "Record the token usage of a served LLM policy in the episode (#1424)",
+    "image_tag_of_this_commit": "positro/pi05-droid:6dd1b5b"
+  },
+  "openpi": {
+    "repository": "https://github.com/Positronic-Robotics/openpi.git",
+    "commit": "00f1f4e6f26ce041972864b505e5dd2dafc19246"
+  },
+  "runtime_base": {
+    "name": "positro/openpi-base:00f1f4e",
+    "digest": "sha256:ee99a0fe40c91570e87cd3e0b00321be7d480d470a49469fb8e6687deeacbb29",
+    "layers": 21,
+    "compressed_layer_bytes": 8995871393,
+    "layer_prefix_of_scored_image": true
+  },
+  "asset_stage_base": {
+    "name": "google/cloud-sdk:slim",
+    "digest": "sha256:c70885ba9f0450ea9987b1c5dc1ab80acc768bac2fe783962dc98a64ea74c806",
+    "manifest_http": 200
+  },
+  "serving": {
+    "command": "droid_jointpos",
+    "checkpoint_uri": "gs://openpi-assets-simeval/pi05_droid_jointpos",
+    "config_name": "pi05_droid_jointpos",
+    "action": "absolute joint position",
+    "grip": "binarized",
+    "commands_per_chunk": 15,
+    "rate_hz": 15,
+    "horizon_sec": null,
+    "policy_query": null,
+    "cameras": "wrist and exterior, resize 224, bound",
+    "tokenizer_url": "https://data.phail.ai/assets/paligemma_tokenizer.model"
+  },
+  "scored_image_not_used_as_base": {
+    "digest": "sha256:3102f94e34914f1477689ad12d72fe727690733edd5f8c6885d48f81fda5c3e8",
+    "role": "reference score only"
+  },
+  "eval": "competition.sim_stage_2_v5",
+  "transaction_key": "e17-source-rebuild-v1",
+  "registry_repository": "docker.io/sanya2025/pi05-droid-e17"
+}

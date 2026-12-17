@@ -1,0 +1,2 @@
+contrast,point_difference,draws,seed,generator,lower_index,upper_index,lower,upper,bootstrap_mean,assumption
+2026-12-07_minus_2026-12-04,-0.020238095238095166,10000,20261214,Python random.Random,250,9750,-0.07777777754125142,0.03849206353936874,-0.019760595232759207,Conditional on these two runs and the 210 tasks. Not an interval for a future policy run.

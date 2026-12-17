@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Same Weights, Different Scores: Evaluation Variability, Action Horizon, and Failure Modes of a π0.5-DROID Policy"
+message: "Cite this record when you use the build recipe or the write-up."
+type: software
+authors:
+  - given-names: Sanja
+    family-names: Damjanovic
+abstract: "An empirical study of repeated scores, one action-horizon contrast, household failure labels, and a source build for a π0.5-DROID policy on the Nebius × Positronic benchmark."
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-12-17
+keywords:
+  - vision-language-action
+  - reproducibility
+  - action horizon
+  - robot policy

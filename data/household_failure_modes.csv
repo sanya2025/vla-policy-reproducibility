@@ -1,0 +1,18 @@
+kind,label,count,denominator,submission
+earliest_phase,pre-grasp pose,21,48,18d99ba9086d6570
+earliest_phase,missed contact,8,48,18d99ba9086d6570
+earliest_phase,wrong object,8,48,18d99ba9086d6570
+earliest_phase,slip or failed lift,8,48,18d99ba9086d6570
+earliest_phase,gripper closure,1,48,18d99ba9086d6570
+earliest_phase,transport,1,48,18d99ba9086d6570
+earliest_phase,placement or release,1,48,18d99ba9086d6570
+primary_mode,unknown,12,48,18d99ba9086d6570
+primary_mode,handle alignment,6,48,18d99ba9086d6570
+primary_mode,lost visibility,5,48,18d99ba9086d6570
+primary_mode,bad height,4,48,18d99ba9086d6570
+primary_mode,initial visibility,4,48,18d99ba9086d6570
+primary_mode,unintended contact,4,48,18d99ba9086d6570
+primary_mode,bad orientation,4,48,18d99ba9086d6570
+primary_mode,failed lift,4,48,18d99ba9086d6570
+primary_mode,wrong target,4,48,18d99ba9086d6570
+primary_mode,bad placement,1,48,18d99ba9086d6570

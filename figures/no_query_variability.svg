@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img">
+<title>Historical no-query evaluation variability</title>
+<desc>The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</desc>
+<rect width="760" height="520" fill="#fbf9f6"/>
+<text x="24.0" y="32.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1a1a1a" text-anchor="start">Empty-query catalog totals</text>
+<text x="24.0" y="54.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">Open marker: 1 December, before the published 2 December simulator change.</text>
+<rect x="86" y="139.1" width="620" height="24.4" fill="#e7e1d6" stroke="#333333" stroke-dasharray="4 3"/>
+<text x="16.0" y="203.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 16.0 203.0)">Catalog Total</text>
+<line x1="86" y1="78" x2="86" y2="328" stroke="#1a1a1a"/>
+<line x1="86" y1="328" x2="706" y2="328" stroke="#1a1a1a"/>
+<line x1="86" y1="328.0" x2="706" y2="328.0" stroke="#d9d4cc"/>
+<text x="78.0" y="332.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.0</text>
+<line x1="86" y1="278.0" x2="706" y2="278.0" stroke="#d9d4cc"/>
+<text x="78.0" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.1</text>
+<line x1="86" y1="228.0" x2="706" y2="228.0" stroke="#d9d4cc"/>
+<text x="78.0" y="232.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.2</text>
+<line x1="86" y1="178.0" x2="706" y2="178.0" stroke="#d9d4cc"/>
+<text x="78.0" y="182.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.3</text>
+<line x1="86" y1="128.0" x2="706" y2="128.0" stroke="#d9d4cc"/>
+<text x="78.0" y="132.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.4</text>
+<line x1="86" y1="78.0" x2="706" y2="78.0" stroke="#d9d4cc"/>
+<text x="78.0" y="82.0" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333" text-anchor="end">0.5</text>
+<circle cx="210.0" cy="163.5" r="7" fill="#fbf9f6" stroke="#0072b2" stroke-width="2.5"/>
+<text x="222.0" y="167.5" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1a1a1a" text-anchor="start">0.3290</text>
+<text x="210.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">1 Dec H15</text>
+<circle cx="334.0" cy="139.1" r="7" fill="#0072b2"/>
+<text x="346.0" y="143.1" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1a1a1a" text-anchor="start">0.3778</text>
+<text x="334.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">4 Dec H15</text>
+<circle cx="458.0" cy="149.2" r="7" fill="#0072b2"/>
+<text x="470.0" y="153.2" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1a1a1a" text-anchor="start">0.3575</text>
+<text x="458.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">7 Dec H15</text>
+<polygon points="582.0,151.4 590.0,159.4 582.0,167.4 574.0,159.4" fill="#009e73"/>
+<text x="594.0" y="163.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1a1a1a" text-anchor="start">0.3373</text>
+<text x="582.0" y="350.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="middle">E17</text>
+<rect x="24" y="400" width="18" height="12" fill="#e7e1d6" stroke="#333333"/>
+<text x="48.0" y="411.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Historical observed range of the three organizer-image H15 totals.</text>
+<text x="48.0" y="432.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Not a confidence interval. 1 December precedes the 2 December change.</text>
+<circle cx="32.0" cy="456.0" r="7" fill="#fbf9f6" stroke="#0072b2" stroke-width="2.5"/>
+<text x="48.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">1 Dec H15</text>
+<circle cx="150.0" cy="456.0" r="7" fill="#0072b2"/>
+<text x="166.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">Later H15</text>
+<polygon points="270.0,448.0 278.0,456.0 270.0,464.0 262.0,456.0" fill="#009e73"/>
+<text x="286.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">E17, other image</text>
+
+<text x="24" y="504" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</text>
+</svg>

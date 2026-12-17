@@ -1,0 +1,13 @@
+Positronic Robotics Inc.
+Copyright (c) 2025 Positronic Robotics Inc.
+
+The pinned Positronic source is under the Apache License, Version 2.0.
+`recipe/Dockerfile` is derived from `docker/Dockerfile.serve-pi05-droid` at commit `6dd1b5b50f51fd304596469072c096f5fe87f178`.
+The change pins the base image by digest. See `recipe/annotated/Dockerfile` for the notice on the modified text.
+`recipe/Dockerfile` and `recipe/build.sh` keep the submitted bytes.
+
+This repository does not contain checkpoint bytes or the tokenizer file.
+The build downloads those files. The submitted image already contains them.
+The image is not Apache-2.0 as a whole.
+
+Gemma is provided under and subject to the Gemma Terms of Use found at https://ai.google.dev/gemma/terms

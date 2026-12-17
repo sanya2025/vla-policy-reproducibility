@@ -1,0 +1,20 @@
+{
+  "positronic_repository": "https://github.com/Positronic-Robotics/positronic",
+  "positronic_commit": "6dd1b5b50f51fd304596469072c096f5fe87f178",
+  "positronic_commit_time": "2026-11-30T11:52:00Z",
+  "positronic_commit_on_github": true,
+  "github_check_time": "2026-12-14T20:40:00Z",
+  "openpi_repository": "https://github.com/Positronic-Robotics/openpi",
+  "openpi_commit": "00f1f4e6f26ce041972864b505e5dd2dafc19246",
+  "openpi_commit_on_github": true,
+  "openpi_role": "Contents of the pinned runtime base. The Dockerfile does not clone this repository.",
+  "dockerfile_sha256": "9c2729b52f2715cdcfeb8bbcbb156290e7dc2f021ecbaf9e65c0fe404dac4eba",
+  "runtime_base": "docker.io/positro/openpi-base@sha256:ee99a0fe40c91570e87cd3e0b00321be7d480d470a49469fb8e6687deeacbb29",
+  "asset_stage_base": "docker.io/google/cloud-sdk:slim@sha256:c70885ba9f0450ea9987b1c5dc1ab80acc768bac2fe783962dc98a64ea74c806",
+  "submitted_image": "docker.io/sanya2025/pi05-droid-e17@sha256:0a961dba3054a8280934c70e541502441598ac1cf3c5ae11109610be1e181b4b",
+  "config_digest": "sha256:56f22be13eb23375306424e7e72400d76fa532a3656b474b47b2f0a0450904c9",
+  "build_context_transferred": "153.74MB",
+  "tracked_context_bytes_after_dockerignore": 153684178,
+  "tracked_context_file_count": 1107,
+  "byte_identical_rebuild": false
+}

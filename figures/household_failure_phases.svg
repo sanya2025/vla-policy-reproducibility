@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img">
+<title>Household earliest-failure-phase distribution</title>
+<desc>The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</desc>
+<rect width="760" height="460" fill="#fbf9f6"/>
+<text x="32.0" y="36.0" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#1a1a1a" text-anchor="start">Household earliest failure phase</text>
+<text x="32.0" y="58.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#333333" text-anchor="start">48 unsuccessful episodes of submission 18d99ba9086d6570.</text>
+<text x="168.0" y="94.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">pre-grasp pose</text>
+<rect x="180" y="78" width="201.2" height="22" fill="#0072b2"/>
+<text x="389.2" y="94.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">21 (43.8%)</text>
+<text x="168.0" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">missed contact</text>
+<rect x="180" y="114" width="76.7" height="22" fill="#0072b2"/>
+<text x="264.7" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">8 (16.7%)</text>
+<text x="168.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">wrong object</text>
+<rect x="180" y="150" width="76.7" height="22" fill="#0072b2"/>
+<text x="264.7" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">8 (16.7%)</text>
+<text x="168.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">slip or failed lift</text>
+<rect x="180" y="186" width="76.7" height="22" fill="#0072b2"/>
+<text x="264.7" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">8 (16.7%)</text>
+<text x="168.0" y="238.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">gripper closure</text>
+<rect x="180" y="222" width="9.6" height="22" fill="#0072b2"/>
+<text x="197.6" y="238.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">1 (2.1%)</text>
+<text x="168.0" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">transport</text>
+<rect x="180" y="258" width="9.6" height="22" fill="#0072b2"/>
+<text x="197.6" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">1 (2.1%)</text>
+<text x="168.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="end">placement or release</text>
+<rect x="180" y="294" width="9.6" height="22" fill="#0072b2"/>
+<text x="197.6" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a" text-anchor="start">1 (2.1%)</text>
+
+<text x="24" y="444" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333333">The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).</text>
+</svg>
