@@ -1,7 +1,7 @@
 family,comparison,raw_p,holm_p,m,conditions
 post_update_same_image,H8_vs_2026-12-04,0.011507789735333063,0.023015579470666126,2,Same image. H8 query differs. One H8 run.
 post_update_same_image,2026-12-04_vs_2026-12-07,0.7607916425613439,0.7607916425613439,2,Same image. Empty query. Two runs.
-mixed_condition_exploratory,H8_vs_2026-12-04,0.011507789735333063,0.04603115894133225,4,Includes 1 Dec, which is before the embodiment-string change.
-mixed_condition_exploratory,2026-12-01_vs_2026-12-04,0.0895310789346695,0.2685932368040085,4,Includes 1 Dec, which is before the embodiment-string change.
-mixed_condition_exploratory,2026-12-01_vs_2026-12-07,0.22948101302608848,0.45896202605217696,4,Includes 1 Dec, which is before the embodiment-string change.
-mixed_condition_exploratory,2026-12-04_vs_2026-12-07,0.7607916425613439,0.7607916425613439,4,Includes 1 Dec, which is before the embodiment-string change.
+mixed_condition_exploratory,H8_vs_2026-12-04,0.011507789735333063,0.04603115894133225,4,"Includes 1 Dec, which is before the embodiment-string change."
+mixed_condition_exploratory,2026-12-01_vs_2026-12-04,0.0895310789346695,0.2685932368040085,4,"Includes 1 Dec, which is before the embodiment-string change."
+mixed_condition_exploratory,2026-12-01_vs_2026-12-07,0.22948101302608848,0.45896202605217696,4,"Includes 1 Dec, which is before the embodiment-string change."
+mixed_condition_exploratory,2026-12-04_vs_2026-12-07,0.7607916425613439,0.7607916425613439,4,"Includes 1 Dec, which is before the embodiment-string change."

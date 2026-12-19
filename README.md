@@ -4,6 +4,10 @@ An empirical study of a π0.5-DROID policy on the Nebius × Positronic benchmark
 
 The robot evaluations in this work ran on the Positronic Robotics platform (https://positronic.ro).
 
+## Findings
+
+Two evaluations of the same policy image differed by only three binary successes, yet 43 of 210 tasks changed outcome. This repository examines evaluation variability, action-execution horizon, household failure modes, and the provenance of a scored source build. Read the complete report in [`docs/WRITEUP.md`](docs/WRITEUP.md).
+
 This repository contains the submitted recipe for the policy image that scored on `competition.sim_stage_2_v5`. A new build follows that recipe. It is not guaranteed to match the scored digest or the scored behaviour. Read `LIMITATIONS.md`.
 
 The submitted image is:
