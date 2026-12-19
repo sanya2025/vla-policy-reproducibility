@@ -326,7 +326,14 @@ def catalog_axis(left: float, top: float, plot_w: float, plot_h: float, y_max: f
     return lines
 
 
-def plot_totals(runs: list[dict[str, object]], left: float, top: float, plot_w: float, plot_h: float) -> list[str]:
+def plot_totals(
+    runs: list[dict[str, object]],
+    left: float,
+    top: float,
+    plot_w: float,
+    plot_h: float,
+    value_ys: list[float] | None = None,
+) -> list[str]:
     y_max = 0.5
     lines = catalog_axis(left, top, plot_w, plot_h, y_max)
     step = plot_w / (len(runs) + 1)
@@ -335,7 +342,8 @@ def plot_totals(runs: list[dict[str, object]], left: float, top: float, plot_w: 
         x = left + (index + 1) * step
         y = top + plot_h - plot_h * total / y_max
         lines.append(run_marker(run, x, y))
-        lines.append(text(x + 12, y + 4, 12, INK, f"{total:.4f}"))
+        label_y = y + 4 if value_ys is None else value_ys[index]
+        lines.append(text(x + 12, label_y, 12, INK, f"{total:.4f}"))
         lines.append(text(x, top + plot_h + 22, 13, INK, str(run["run_label"]), "middle"))
     return lines
 
@@ -352,9 +360,16 @@ def variability_figure(runs: list[dict[str, object]]) -> None:
         text(24, 32, 18, INK, "Empty-query catalog totals"),
         text(24, 54, 13, MUTED, "Open marker: 1 December, before the published 2 December simulator change."),
     ]
-    lines.extend(plot_totals(selected, left, top, plot_w, plot_h))
     band_top = top + plot_h - plot_h * high / y_max
     band_bottom = top + plot_h - plot_h * low / y_max
+    value_ys = []
+    for run in selected:
+        total = float(run["catalog_total"])
+        if total >= (low + high) / 2:
+            value_ys.append(band_top - 16)
+        else:
+            value_ys.append(band_bottom + 30)
+    lines.extend(plot_totals(selected, left, top, plot_w, plot_h, value_ys))
     lines.insert(
         2,
         (

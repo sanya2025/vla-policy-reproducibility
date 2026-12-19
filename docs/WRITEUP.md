@@ -8,7 +8,7 @@ The robot evaluations in this work ran on the Positronic Robotics platform (http
 
 **Abstract**
 
-A single leaderboard total can conceal substantial task-level change. We report five official evaluations of one π0.5-DROID joint-position policy on `competition.sim_stage_2_v5` (210 tasks). H15 denotes an empty policy query, which executes the native 15 commands (1.0 s). H8 denotes the query `horizon_sec=0.5333333333333333`, which keeps 8 commands. After the 2 December 2026 simulator update, two H15 runs of the same organizer image scored 0.3778 and 0.3575. Those runs succeeded on 70 and 67 tasks. The net difference of three conceals 43 changes in binary outcome (20.5%): 23 tasks succeeded only on 4 December, and 20 succeeded only on 7 December. An exact McNemar test on those discordant binary outcomes gives a nominal task-level p-value of 0.7608 (kappa 0.534). Across three historical H15 runs, a set that includes one run from before that update, 115 tasks never succeeded and 39 succeeded in every run. On the household part, each of those three runs scored 2 of 50, yet no household task succeeded in all three runs. One H8 run of the same image, evaluated on 4 December, scored 0.2889, which is 0.0889 below the same-day H15 total (23.5%). The matched counts are 41 tasks succeeding in both runs, 29 in H15 only, 12 in H8 only, and 128 in neither (exact McNemar nominal p = 0.0115, kappa 0.532). That H8 run is unreplicated. In the author's review of 48 unsuccessful household episodes from the 1 December submission, pre-grasp pose is the largest phase label, at 21 of 48 (43.8%). A source rebuild scored 0.3373 and stood at Combined rank 40 on 14 December 2026. Behavioral equivalence of that rebuild and the organizer image was not established.
+A single leaderboard total can conceal substantial task-level change. We report five official evaluations of one π0.5-DROID joint-position policy on `competition.sim_stage_2_v5` (210 tasks). H15 denotes an empty policy query, which executes 15 commands at 15 Hz (1.0 s). H8 denotes a query that executes 8 commands at 15 Hz (approximately 0.5333 s). After the 2 December 2026 simulator update, two H15 runs of the same organizer image scored 0.3778 and 0.3575. Those runs succeeded on 70 and 67 tasks. The net difference of three conceals 43 changes in binary outcome (20.5%): 23 tasks succeeded only on 4 December, and 20 succeeded only on 7 December. An exact McNemar test on those discordant binary outcomes gives a nominal task-level p-value of 0.7608 (κ 0.534). Across three historical H15 runs, a set that includes one run from before that update, 115 tasks never succeeded and 39 succeeded in every run. On the household part, each of those three runs scored 2 of 50, yet no household task succeeded in all three runs. One H8 run of the same image, evaluated on 4 December, scored 0.2889, which is 0.0889 below the same-day H15 total (23.5%). The matched counts are 41 tasks succeeding in both runs, 29 in H15 only, 12 in H8 only, and 128 in neither (exact McNemar nominal p = 0.0115, κ 0.532). That H8 run is unreplicated. In the author's review of 48 unsuccessful household episodes from the 1 December submission, pre-grasp pose is the largest phase label, at 21 of 48 (43.8%). A source rebuild scored 0.3373 and stood at Combined rank 40 on 14 December 2026. Behavioral equivalence of that rebuild and the organizer image was not established.
 
 ## 1. How reliable is a single vision-language-action (VLA) evaluation?
 
@@ -20,13 +20,15 @@ This study does not introduce a new model or method. It asks four questions. How
 
 ## 2. Benchmark, policy, and evaluation methodology
 
-The eval is `competition.sim_stage_2_v5`. It has four parts: MolmoSpaces household (50 episodes), MolmoSpaces laboratory (55), RoboLab stage 2 (50), and RoboLab laboratory (55). Each part returns a primary. The catalog Total is the mean of two pools. A pool is the episode-weighted mean of the two primaries in that simulator. For the E17 part primaries, the mean of the two pools equals the official primary, 0.3373. Appendix B gives the unrounded arithmetic. The CSV retains the full value.
+The eval is `competition.sim_stage_2_v5`. It has four parts: MolmoSpaces household (50 episodes), MolmoSpaces laboratory (55), RoboLab stage 2 (50), and RoboLab laboratory (55). Each part returns a primary. The catalog Total is the mean of two pools. A pool is the episode-weighted mean of the two primaries in that simulator. For the E17 part primaries, the mean of the two pools equals the official primary, 0.3373. Appendix B, Table 4, gives the E17 aggregation. Full-precision values are in `data/stage2_v5_runs.csv`.
 
-Graded primaries and binary success are different quantities. In a standard RoboLab task, an unsuccessful episode scores the share of the task that the robot completed [10]. In a RoboLab lab task, an unsuccessful episode scores 0. Paired tests below use the per-task binary success outcome. All differences were calculated from full-precision scores before rounding. The difference between the 4 December and 7 December totals is 0.020238095238095166, reported as 0.0202. Subtracting the displayed totals 0.3778 and 0.3575 yields 0.0203.
+Graded primaries and binary success are different quantities. In a standard RoboLab task, an unsuccessful episode scores the share of the task that the robot completed [10]. In a RoboLab lab task, an unsuccessful episode scores 0. Paired tests below use the per-task binary success outcome. All differences were calculated from full-precision scores before rounding. They may therefore differ slightly from differences between displayed values. The difference between the 4 December and 7 December totals is 0.0202.
 
-The server command is `droid_jointpos`. The OpenPI config name is `pi05_droid_jointpos`. The checkpoint URI is the simeval joint-position object named in that config. It is not claimed to be the base π0.5 checkpoint described in [2]. The action is an absolute joint position with a binarized grip. The model emits 15 commands at 15 Hz. H15, an empty policy query, keeps those 15 commands (1.0 s). H8, the query `horizon_sec=0.5333333333333333`, keeps indexes 0 through 7 (8 commands). The query does not change the weights.
+The server command is `droid_jointpos`. The OpenPI config name is `pi05_droid_jointpos`. The checkpoint URI is the simeval joint-position object named in that config. It is not claimed to be the base π0.5 checkpoint described in [2]. The action is an absolute joint position with a binarized grip. The model emits 15 commands at 15 Hz. H15, an empty policy query, executes those 15 commands at 15 Hz (1.0 s). H8 executes 8 commands at 15 Hz (approximately 0.5333 s). The H8 query is `horizon_sec=0.5333333333333333`. It keeps indexes 0 through 7. The query does not change the weights.
 
-Five official runs are in `data/stage2_v5_runs.csv`.
+Table 1 is the overview of the five official runs. The first four rows use the organizer image. The E17 row is a source rebuild. The five runs are also recorded in `data/stage2_v5_runs.csv`.
+
+**Table 1. Five official evaluations, submission identifiers, image configurations, policy queries, and Catalog Totals.**
 
 | Run | Submission | Image group | Query | Catalog Total |
 | --- | --- | --- | --- | ---: |
@@ -42,39 +44,43 @@ On 2 December 2026 at 17:14 UTC, the organizers stated that both simulators bega
 
 Task pairing uses the task id. Each task has one trial in a run. Result files do not contain a policy sampling seed. The rules state that the two shoulder cameras are ordered at random on each run [10]. That order is not in the result files. Shared run-level conditions, including the machine and a camera-order draw, may induce dependence among tasks in one evaluation.
 
-Paired binary outcomes use an exact McNemar test [8]. Kappa summarizes agreement of the two outcomes [9]. The resulting p-value is nominal at the task level, because the test treats discordant tasks as independent and shared run-level conditions may induce dependence. A non-significant nominal p-value is not evidence that two runs are equivalent. Holm adjustment is reported for exploratory families of tables [17]. Intervals for a single proportion use the Clopper-Pearson method [18]. The same H8 run appears in more than one comparison, so those comparisons are not separate replications.
+Paired binary outcomes use an exact McNemar test [8]. Cohen's κ summarizes agreement of the two outcomes [9]. The resulting p-value is nominal at the task level, because the test treats discordant tasks as independent and shared run-level conditions may induce dependence. A non-significant nominal p-value is not evidence that two runs are equivalent. Holm adjustment is reported for exploratory families of tables [17]. Intervals for a single proportion use the Clopper-Pearson method [18]. The same H8 run appears in more than one comparison, so those comparisons are not separate replications.
 
-The run is the unit for a repeated evaluation of a whole policy. This study has three historical H15 runs of the organizer image, one H8 run, and one scored rebuild.
+The run is the unit for a repeated evaluation of a whole policy. This study has three historical H15 runs of the organizer image, one H8 run, and one scored rebuild. Figure 1 shows the five Catalog Totals.
 
 ![Five evaluation totals](../figures/score_dotplot.svg)
 
 Figure 1. Catalog totals for the five runs. The open marker is 1 December, before the published 2 December simulator change. Filled circles are later empty-query runs of the organizer image. The square is H8 on that image. The diamond is the E17 image. The vertical axis is Catalog Total. The figure has no uncertainty band.
 
+Figure 2 shows the graded simulator pools for the same five runs.
+
 ![Graded simulator pools](../figures/simulator_comparison.svg)
 
-Figure 2. Graded simulator pools for the same five runs. A pool is the episode-weighted mean of two part primaries. These bars are not binary success rates. The starred label is 1 December, before the published simulator change. Labels use three decimal places. Between 4 December and 7 December H15, the MolmoSpaces pool fell from 0.295 to 0.248 while the RoboLab pool rose from 0.460 to 0.467. Full values are in `data/stage2_v5_runs.csv`.
+Figure 2. Graded simulator pools for the same five runs. A pool is the episode-weighted mean of two part primaries. These bars are not binary success rates. The starred label is 1 December, before the published simulator change. Labels use three decimal places. Between 4 December and 7 December H15, the MolmoSpaces pool fell from 0.2952 to 0.2476 while the RoboLab pool rose from 0.4603 to 0.4675. Full values are in `data/stage2_v5_runs.csv`.
 
 ## 3. Repeated evaluation variability
 
-The post-update same-image H15 comparison is 4 December (0.3778) and 7 December (0.3575). The later total is lower by 0.0202. Those runs succeeded on 70 and 67 tasks. On 210 tasks, both succeed on 47, only the earlier run succeeds on 23, only the later run succeeds on 20, and both fail on 120. The net loss is 3 tasks, yet 43 of 210 outcomes changed (20.5%). Of the 90 tasks solved at least once, 47 succeeded twice. Kappa is 0.534. The exact McNemar nominal task-level p-value is 0.7608. That p-value reflects the near balance of 23 losses and 20 gains. It does not measure how often the outcomes changed.
+The post-update same-image H15 comparison is 4 December (0.3778) and 7 December (0.3575). The later total is lower by 0.0202. Those runs succeeded on 70 and 67 tasks. On 210 tasks, both succeed on 47, only the earlier run succeeds on 23, only the later run succeeds on 20, and both fail on 120. The net loss is 3 tasks, yet 43 of 210 outcomes changed (20.5%). Of the 90 tasks solved at least once, 47 succeeded twice. Cohen's κ is 0.534. The exact McNemar nominal task-level p-value is 0.7608. That p-value reflects the near balance of 23 losses and 20 gains. It does not measure how often the outcomes changed.
 
 A stratified paired bootstrap of the catalog difference, 7 December minus 4 December, used 10000 draws, Python `random.Random`, and seed 20261214. Episodes were resampled with replacement inside each part, and the same draw was used for both runs. The 0-based indexes 250 and 9750 of the sorted differences are −0.0778 and 0.0385. The interval includes zero. It also includes differences larger than the observed gap. The interval is conditional on these two runs and this task list. It is not a confidence interval for a future policy run.
 
-The three historical H15 totals, which include the 1 December run, have mean 0.3548, range width 0.0488, and sample standard deviation 0.0245. The standard deviation describes these three numbers. It is not a standard error for a future run, and it is not an evaluation noise floor. Because 1 December may sit under a different simulator condition, this historical range is separate from the post-update comparison above.
+The three historical H15 totals, which include the 1 December run, have mean 0.3548, range width 0.0488, and sample standard deviation 0.0245. The standard deviation describes these three numbers. It is not a standard error for a future run, and it is not an evaluation noise floor. Because 1 December may sit under a different simulator condition, this historical range is separate from the post-update comparison above. Figure 3 shows the empty-query totals and that historical observed range.
 
 ![Empty-query totals](../figures/no_query_variability.svg)
 
 Figure 3. Empty-query catalog totals. The shaded band is the historical observed range of the three organizer-image H15 totals. It is not a confidence interval. The open marker is 1 December, before the published 2 December simulator change. The diamond is the E17 image.
 
-The post-update pair is the first row. The other two rows are historical comparisons that include 1 December. Exact McNemar nominal task-level p-values are in the last column.
+Table 2 gives paired outcomes, Cohen's κ, and nominal exact McNemar p-values for the three H15 evaluations. The 4 December and 7 December row is the post-update pair. The other two rows are historical comparisons that include 1 December.
 
-| Pair | Both | Only earlier | Only later | Both fail | Kappa | Nominal p |
+**Table 2. Pairwise agreement across 210 tasks in the three H15 evaluations. Comparisons involving 1 December span the published simulator change.**
+
+| Pair | Both | Only earlier | Only later | Both fail | κ | Nominal p |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 4 Dec vs 7 Dec, post-update | 47 | 23 | 20 | 120 | 0.534 | 0.7608 |
 | 1 Dec vs 4 Dec, historical | 47 | 12 | 23 | 128 | 0.610 | 0.0895 |
 | 1 Dec vs 7 Dec, historical | 46 | 13 | 21 | 130 | 0.615 | 0.2295 |
 
-The 1 December rows cross the published descriptor change. None of these probabilities is a proof of equivalence.
+The 1 December rows cross the published descriptor change. None of these probabilities is a proof of equivalence. Figure 4 shows the paired binary outcomes for the post-update H15 pair and for the 4 December H15–H8 pair.
 
 ![Paired outcomes](../figures/paired_outcomes.svg)
 
@@ -82,7 +88,7 @@ Figure 4. Paired binary outcomes on 210 tasks. Panel A is post-update H15, 4 Dec
 
 For an exploratory family of two post-update, same-image overall tables (H8 versus 4 December, and 4 December versus 7 December), the Holm-adjusted nominal p-values are 0.0230 and 0.7608. A second exploratory family of four overall tables gives Holm values 0.0460, 0.2686, 0.4590, and 0.7608. The second family includes the historical 1 December run.
 
-Of 210 tasks in those three historical runs, 115 succeeded in zero runs, 33 in one, 23 in two, and 39 in all three. The post-update pair alone has 120 tasks succeeding in neither run, 43 in one run, and 47 in both. Aggregate rates conceal that split. Two runs can share a success count and still succeed on different tasks. A two-run "never" category and a three-run "never" category answer different questions, because the number of opportunities differs.
+Of 210 tasks in those three historical runs, 115 succeeded in zero runs, 33 in one, 23 in two, and 39 in all three. The post-update pair alone has 120 tasks succeeding in neither run, 43 in one run, and 47 in both. Aggregate rates conceal that split. Two runs can share a success count and still succeed on different tasks. A two-run "never" category and a three-run "never" category answer different questions, because the number of opportunities differs. Figure 5 shows those task-stability counts.
 
 ![Task stability](../figures/task_stability.svg)
 
@@ -94,6 +100,10 @@ Shared run-level conditions may induce dependence among tasks in one evaluation.
 
 H8 is submission `4f1adce23a382fa4`. It uses the organizer image and the 8-command query. It was evaluated on 4 December 2026, the same day as the 4 December H15 run and after the published simulator change. That date match is why 4 December is the paired H15 reference. Same-day matching does not control seed, camera order, or host load. The task-level table exists for the comparison with 4 December H15 only. The H8 success vector was not retained, so matched tables against 1 December, 7 December, and E17 cannot be computed from the files that remain. Catalog totals and binary success counts can still be compared, because those aggregates were recorded. The binary count for E17 is incomplete: the RoboLab stage success count was not stored.
 
+H8 scored below all four H15 entries. Only 4 December has a matched task-level horizon comparison. Table 3 reports the Catalog Total and binary success-rate differences, calculated as H8 minus H15. The E17 binary result is not available.
+
+**Table 3. Differences in Catalog Total and binary success rate between H8 and each H15 evaluation, calculated as H8 minus H15.**
+
 | H15 run | Same image | Task table | Catalog difference (H8 − H15) | Binary rate difference |
 | --- | --- | --- | --- | ---: |
 | 1 Dec, historical | yes | no | −0.0401 | −2.9 percentage points (53 vs 59) |
@@ -101,9 +111,9 @@ H8 is submission `4f1adce23a382fa4`. It uses the organizer image and the 8-comma
 | 7 Dec, post-update | yes | no | −0.0687 | −6.7 percentage points (53 vs 67) |
 | E17, other image | no | no | −0.0484 | not available |
 
-The H8 total is below every H15 total in this table, and the H8 binary count (53) is below every H15 binary count (59, 70, and 67). The E17 binary count is unavailable. The 4 December table is the only matched horizon contrast, and it is a post-update same-image comparison. Figure 4 gives those matched counts: both succeed on 41, H15 only on 29, H8 only on 12, and neither on 128. Kappa is 0.532. The exact McNemar nominal p-value is 0.0115. Relative to that H15 total, the catalog difference is −23.5%. Binary successes fell from 70 to 53, a difference of −8.1 percentage points.
+The H8 total is below every H15 total in Table 3, and the H8 binary count (53) is below every H15 binary count (59, 70, and 67). The E17 binary count is unavailable. The 4 December table is the only matched horizon contrast, and it is a post-update same-image comparison. Figure 4 gives those matched counts: both succeed on 41, H15 only on 29, H8 only on 12, and neither on 128. Cohen's κ is 0.532. The exact McNemar nominal p-value is 0.0115. Relative to that H15 total, the catalog difference is −23.5%. Binary successes fell from 70 to 53, a difference of −8.1 percentage points.
 
-The two contrasts in Figure 4 have similar numbers of discordant tasks (43 and 41) and similar kappa (0.534 and 0.532), but different balances of gains and losses (23 versus 20, and 29 versus 12). The pairs share the 4 December H15 run, so this reading is descriptive. Part primaries moved by different amounts. The RoboLab laboratory binary count went from 25 successes to 14, and the discordant cells in that part are 11 and 0. Of the net 17 fewer successes, 11 came from that part. RoboLab stage binary success went from 14 to 15, while its graded primary still fell. Household binary success went from 2 to 1. The 1 December row is a historical comparison. The E17 row uses a different image.
+The two contrasts in Figure 4 have similar numbers of discordant tasks (43 and 41) and similar κ (0.534 and 0.532), but different balances of gains and losses (23 versus 20, and 29 versus 12). The pairs share the 4 December H15 run, so this reading is descriptive. Part primaries moved by different amounts. The RoboLab laboratory binary count went from 25 successes to 14, and the discordant cells in that part are 11 and 0. Of the net 17 fewer successes, 11 came from that part. RoboLab stage binary success went from 14 to 15, while its graded primary still fell. Household binary success went from 2 to 1. The 1 December row is a historical comparison. The E17 row uses a different image. Figure 6 shows the 4 December horizon comparison by part.
 
 ![Horizon comparison](../figures/horizon_comparison.svg)
 
@@ -115,7 +125,7 @@ Two mechanisms are plausible, and neither was measured. A shorter chunk implies 
 
 ## 5. Household task reliability and failure taxonomy
 
-The household part is 50 tasks. Each of the three historical H15 runs scored 0.0400, which is 2 successes. The separate H8 run scored 0.0200, which is 1 success. Across the three H15 runs, 45 tasks never succeeded, 4 succeeded once, 1 succeeded twice, and 0 succeeded three times. Six successful trials were distributed across five tasks. No household task succeeded in every H15 run. The matching 2-of-50 rates hide a change in which tasks succeeded. This count includes the historical 1 December run and does not include H8.
+The household part is 50 tasks. Each of the three historical H15 runs scored 0.0400, which is 2 successes. The separate H8 run scored 0.0200, which is 1 success. Across the three H15 runs, 45 tasks never succeeded, 4 succeeded once, 1 succeeded twice, and 0 succeeded three times. Six successful trials were distributed across five tasks. No household task succeeded in every H15 run. The matching 2-of-50 rates hide a change in which tasks succeeded. This count includes the historical 1 December run and does not include H8. Figure 7 shows the household task counts across those three H15 runs.
 
 ![Household reliability](../figures/household_reliability.svg)
 
@@ -131,7 +141,7 @@ Primary-mode counts on the same 48 episodes are: unknown 12, handle alignment 6,
 
 Ambiguous identities were resolved from scene cues already in the notes. The two "pick up the bowl" episodes were separated by object neighborhood, and the two spoon episodes were separated the same way. The phase is the earliest labeled failure, not an inferred internal state of the policy. No new video review was done for this paper.
 
-Five episodes keep the phase label "slip or failed lift" where the note does not fully support a slip or a failed lift: pick 173, pick-and-place 319, pick 561, pick-and-place 659, and pick 895. Benchmark 561 here is the bowl pick, not the egg-placement episode that shares that number. The audit leaves those labels as written. Excluding those five labels leaves 43 episodes. Slip or failed lift falls from 8 to 3. Pre-grasp pose remains 21 of 43 (48.8%) and remains the largest category. It is still not a majority. The other phase counts are unchanged. Taken together, pre-grasp pose, missed contact, and wrong-object selection accounted for 37 of the 48 unsuccessful episodes (77.1%). After excluding the five weakly supported slip-or-failed-lift labels, these three categories accounted for 37 of the remaining 43 episodes (86.0%). These shares describe the recorded phase labels. They are not demonstrated causes.
+Five episodes keep the phase label "slip or failed lift" where the note does not fully support a slip or a failed lift: pick 173, pick-and-place 319, pick 561, pick-and-place 659, and pick 895. Benchmark 561 here is the bowl pick, not the egg-placement episode that shares that number. The audit leaves those labels as written. Excluding those five labels leaves 43 episodes. Slip or failed lift falls from 8 to 3. Pre-grasp pose remains 21 of 43 (48.8%) and remains the largest category. It is still not a majority. The other phase counts are unchanged. Taken together, pre-grasp pose, missed contact, and wrong-object selection accounted for 37 of the 48 unsuccessful episodes (77.1%). After excluding the five weakly supported slip-or-failed-lift labels, these three categories accounted for 37 of the remaining 43 episodes (86.0%). These shares describe the recorded phase labels. They are not demonstrated causes. Figure 8 shows the earliest-phase counts for the 48 unsuccessful household episodes.
 
 ![Earliest failure phase](../figures/household_failure_phases.svg)
 
@@ -151,7 +161,7 @@ A fetch without `--run` was executed on 15 December 2026. It checked out commit 
 
 The submitted image config digest is `sha256:56f22be13eb23375306424e7e72400d76fa532a3656b474b47b2f0a0450904c9`. The layer created by `COPY --link . /positronic` is `sha256:0ed29865dcce801d08cc487d87f485d9dd4bc04f1c95b07a1903fc89811b9a89`. Its digest matched the download. Compared with the pinned commit, that layer adds six files under `experiments/e17_policy_image/` and no other untracked experiment tree. `provenance.json` in that layer contains one absolute local worktree path. The scan did not find the private repository name, a cloud key, a signed URL, or an infrastructure identifier. The OpenPI layer `sha256:fb8cf5eae3f9de9456affe813c2b9b44d9eb86a78e8f84b93c5ec0509ea1d069` contains `LICENSE_GEMMA.txt`. Later history does not delete `/openpi` or `/positronic`. A merged root filesystem was not assembled, and the checkpoint layer was not downloaded.
 
-The E17 total, 0.3373, sits inside the minimum and maximum of the three historical H15 totals. It is below both post-update H15 totals (0.3778 and 0.3575). Combined rank was 40 on 14 December 2026. Two local samples from the submitted image, on a zero observation, differed by a maximum absolute joint gap of 0.356. That within-image probe is not an official episode, and it is not a comparison with the organizer image. Behavioral equivalence of the submitted image and the organizer image was not established. No clean rebuild from this release directory has been executed. A future build is not claimed to be byte-identical. The organizer tag `positro/pi05-droid:6dd1b5b` resolves to digest `sha256:3102f94e34914f1477689ad12d72fe727690733edd5f8c6885d48f81fda5c3e8`. E17 is built from the same Positronic commit and the same upstream recipe with one line changed, and it is a different image. The record supports four statements: the build procedure is published and its fetch step was executed; software construction remains subject to the unpinned items above; byte identity and a reproduced score are not claimed for a new build; behavioral equivalence with the organizer image is not established.
+The E17 total, 0.3373, sits inside the minimum and maximum of the three historical H15 totals. It is below both post-update H15 totals (0.3778 and 0.3575). Combined rank was 40 on 14 December 2026. Two local samples from the submitted image, on a zero observation, differed by a maximum absolute joint gap of 0.356. That within-image probe is not an official episode, and it is not a comparison with the organizer image. Behavioral equivalence of the submitted image and the organizer image was not established. No clean rebuild from this release directory has been executed. A future build is not claimed to be byte-identical. The organizer tag `positro/pi05-droid:6dd1b5b` resolves to digest `sha256:3102f94e34914f1477689ad12d72fe727690733edd5f8c6885d48f81fda5c3e8`. E17 is built from the same Positronic commit and the same upstream recipe with one line changed, and it is a different image. The record supports four statements: the build procedure is published and its fetch step was executed; software construction remains subject to the unpinned items above; byte identity and a reproduced score are not claimed for a new build; behavioral equivalence with the organizer image is not established. Figure 9 shows the chain from the public commit to the E17 Catalog Total.
 
 ![Build chain](../figures/build_workflow.svg)
 
@@ -213,19 +223,57 @@ The same weights produced different official totals. On the post-update same-ima
 
 The fetch command without `--run` prints the build and stops. The build command is `bash scripts/fetch_and_build.sh --run` on Linux amd64. The context is the checkout root. The Dockerfile path inside that checkout is `experiments/e17_policy_image/Dockerfile`. After a build, the documented one-GPU offline check is `bash build/positronic/experiments/e17_policy_image/validate_offline.sh pi05-droid-e17:local`. HTTP 200 on keepalive checks server availability only. Licence notices are in `NOTICE` and `THIRD_PARTY_NOTICES.md`. The competition terms are [11].
 
-`python3 analysis/render_figures.py` redraws the figures from `data/`. It does not read episode files. The bootstrap interval in `data/bootstrap_catalog.csv` was computed from episode scores that this repository does not contain. A reader with those scores can repeat it with seed 20261214, 10000 draws, stratified resampling inside the four parts, and percentile indexes 250 and 9750. Exact replay also requires the original episode ordering and the sampling implementation.
+The H8 evaluation used the query `horizon_sec=0.5333333333333333`. That query executes 8 commands at 15 Hz. The empty H15 query executes 15 commands at 15 Hz.
+
+`python3 analysis/render_figures.py` redraws the figures from `data/`. It does not read episode files. The bootstrap interval in `data/bootstrap_catalog.csv` was computed from episode scores that this repository does not contain. A reader with those scores can repeat it with seed 20261214, 10000 draws, stratified resampling inside the four parts, and percentile indexes 250 and 9750. Exact replay also requires the original episode ordering and the sampling implementation. This repository does not contain those episode scores, so a bootstrap replay from the released files is not possible.
 
 `python3 scripts/verify_assets.py` checks manifest metadata and was run on `manifests/assets.json`. It does not hash file bytes. `python3 scripts/verify_assets.py --content-dir DIR` hashes files under that directory. That mode was tested on synthetic local fixtures, including a matching file, a checksum mismatch, and a missing file. It was not run on the checkpoint or the image. `--require-sha256` exits 1 because parameter objects have no sha256.
 
 The OpenPI tokenizer code loads `gs://big_vision/paligemma_tokenizer.model` when the cache file is absent. The recipe places the file from `https://data.phail.ai/assets/paligemma_tokenizer.model` at the cache path. Byte identity of those two sources was not checked. This paper does not recommend the fallback.
 
-## Appendix B. Statistical notes
+## Appendix B. Statistical methods and score aggregation
 
-Discordant counts use an exact McNemar test, which is an exact two-sided binomial probability on the discordant pairs, not a chi-squared approximation. The reported p-values are nominal at the task level.
+### Paired statistical analysis
 
-The E17 part primaries are 0.04, 0.4909090909090909, 0.3765333354473114, and 0.41818181818181815. The Molmo pool is 0.2761904761904762. The RoboLab pool is 0.3983492073558625. Their mean equals 0.3372698417731694, which is the leaderboard primary. The body rounds that primary to 0.3373. Holm adjustment multiplies the ordered raw probabilities by the number of remaining tests and enforces monotonicity. Both Holm families in the body are exploratory. The post-update family has two tests. The mixed family has four and includes 1 December.
+The exact two-sided McNemar test is a binomial test conditional on the number of discordant pairs [8]. Under the null hypothesis, the two directions of disagreement have equal probability. The test is not a chi-squared approximation. Cohen's κ measures chance-corrected agreement of the two binary outcomes [9]. The unadjusted p-values are nominal at the task level. Shared run conditions may induce dependence among tasks in one evaluation. A nonsignificant result does not establish equivalence.
 
-Part-level probabilities stay in the artifact tables. The smallest part-level probability is not promoted to a finding.
+### Catalog Total calculation
+
+Each simulator pool is the episode-weighted mean of its two part primaries. Table 4 reports the E17 graded part primaries, the two pools, and the Catalog Total.
+
+**Table 4. E17 graded part primaries, episode-weighted simulator pools, and Catalog Total.**
+
+| Simulator | Evaluation part | Episodes | Graded score |
+| --- | --- | ---: | ---: |
+| MolmoSpaces | Household | 50 | 0.0400 |
+| MolmoSpaces | Laboratory | 55 | 0.4909 |
+| **MolmoSpaces** | **Weighted pool** | **105** | **0.2762** |
+| RoboLab | Stage 2 | 50 | 0.3765 |
+| RoboLab | Laboratory | 55 | 0.4182 |
+| **RoboLab** | **Weighted pool** | **105** | **0.3983** |
+| **Overall** | **Catalog Total** | **210** | **0.3373** |
+
+Let $I_j$ denote the two parts of simulator $j$, $n_i$ the episode count for part $i$, and $s_i$ its graded primary.
+
+$$
+S_j = \frac{\sum_{i \in I_j} n_i s_i}{\sum_{i \in I_j} n_i}
+$$
+
+$$
+S_{\mathrm{catalog}} = \frac{S_{\mathrm{MolmoSpaces}} + S_{\mathrm{RoboLab}}}{2}
+$$
+
+Aggregation uses the full-precision records in `data/stage2_v5_runs.csv`. The displayed values in Table 4 are rounded.
+
+### Multiple-comparison adjustment
+
+Holm's step-down adjustment orders the raw p-values from smallest to largest [17]. The smallest value is multiplied by the number of tests. Each later value is multiplied by a decreasing count of remaining tests. The procedure then replaces each adjusted value by the cumulative maximum of the ordered adjusted values, and it caps each result at one. The adjusted values remain nominal at the task level.
+
+The two exploratory families are as follows. The two-test post-update family contains 4 December H15 versus 7 December H15 and 4 December H15 versus 4 December H8. The four-test family contains those same two comparisons plus 1 December H15 versus 4 December H15 and 1 December H15 versus 7 December H15. The mapping of comparison to adjusted value is in `data/holm_families.csv`. In the two-test family, the adjusted values are 0.0230 for H8 versus 4 December H15 and 0.7608 for 4 December H15 versus 7 December H15. In the four-test family, the adjusted values are 0.0460, 0.2686, 0.4590, and 0.7608, in the order H8 versus 4 December H15, 1 December H15 versus 4 December H15, 1 December H15 versus 7 December H15, and 4 December H15 versus 7 December H15. Nominal p-values and Holm-adjusted p-values are different quantities. The four-test family includes 1 December, which is historical and potentially non-comparable. The same H8 run contributes to both families, so those comparisons are not separate replications.
+
+### Part-level analysis
+
+Part-level results remain available in the repository for transparency. The main statistical interpretation focuses on the overall comparisons. The smallest part-level p-value is not an independent discovery. The descriptive part-level findings remain: in the 4 December H15–H8 comparison, RoboLab laboratory binary success fell from 25 to 14, and 11 of the net 17 fewer successes came from that part.
 
 ## Appendix C. A separate GR00T note
 
