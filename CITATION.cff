@@ -8,7 +8,7 @@ authors:
 abstract: "An empirical study of repeated scores, one action-horizon contrast, household failure labels, and a source build for a π0.5-DROID policy on the Nebius × Positronic benchmark."
 license: Apache-2.0
 version: 1.0.0
-date-released: 2026-12-17
+date-released: 2026-12-19
 keywords:
   - vision-language-action
   - reproducibility
